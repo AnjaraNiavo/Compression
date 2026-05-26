@@ -1,0 +1,3 @@
+pip install numpy as np
+pip install pyqt5 matplotlib numpy
+py -3.11 -m venv venv
